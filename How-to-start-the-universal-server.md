@@ -1,5 +1,6 @@
 # Installation
 
+* `cd modules/client`
 * `npm install`
 
 # Serve
