@@ -4,31 +4,31 @@
   <tbody>
     <tr>
       <td><strong>URL</strong></td>
-      <td><code></code></td>
+      <td><code>/authentication</code></td>
     </tr>
     <tr>
       <td><strong>Method</strong></td>
-      <td><code></code></td>
+      <td><code>POST</code></td>
     </tr>
     <tr>
       <td><strong>URL Params</strong></td>
-      <td></td>
+      <td>None</td>
     </tr>
     <tr>
       <td><strong>Data Params</strong></td>
-      <td><strong></code></td>
+      <td><strong>Required:</strong><code>{ "email" : [alphanumeric], "password" : [alphanumeric] }</code></td>
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  201 Created <br /> <strong>Content:</strong> <code>{ "accessToken": [string] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
-      <td></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong> <code>{"name":"NotAuthenticated","message":"Error","code":401,"className":"not-authenticated","errors":{}}</code></td>
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td><code></code></td>
+      <td><code>curl -H "Content-Type: application/json" -X POST -d '{"email":"admin@smsc.io","password":"admin"}' http://localhost:3030/authentication</code></td>
     </tr>
   </tbody>
 </table>      
