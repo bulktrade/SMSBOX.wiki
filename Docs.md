@@ -33,4 +33,4 @@
   </tbody>
 </table>      
 ### Notes
-1. jwt.secret=smsbox                             
+1. secretKey=smsbox                             
