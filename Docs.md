@@ -204,7 +204,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td><code>curl -H "Content-Type: application/json" -X PUT -d '{ "email": "smsbox@sms.io" }' http://localhost:3030/users/1</code></td>
+      <td><code>curl -H "Content-Type: application/json" -X PATCH -d '{ "email": "smsbox@sms.io" }' http://localhost:3030/users/1</code></td>
     </tr>
   </tbody>
 </table> 
