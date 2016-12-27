@@ -136,8 +136,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td><code>curl -H "Content-Type: application/json" -X POST -d '{ "email": "smsbox@sms.io", "password": "smsbox" }' http://localhost:3030/users
-</code></td>
+      <td><code>curl -H "Content-Type: application/json" -X POST -d '{ "email": "smsbox@sms.io", "password": "smsbox" }' http://localhost:3030/users</code></td>
     </tr>
   </tbody>
 </table> 
