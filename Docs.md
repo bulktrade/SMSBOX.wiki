@@ -20,7 +20,44 @@
     </tr>
     <tr>
       <td><strong>Success Response</strong></td>
-      <td><strong>Code:</strong>  201 Created <br /> <strong>Content:</strong> <code>{ "accessToken": [string] }</code></td>
+      <td><strong>Code:</strong>  201 Created <br /> <strong>Content:</strong> <code>{ "accessToken" : [string] }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong> <code>{"name" : "NotAuthenticated","message" : "Error","code" : 401,"className" : "not-authenticated","errors" : {}}</code></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td><code>curl -H "Content-Type: application/json" -X POST -d '{"email" : "admin@smsc.io","password" : "admin"}' http://localhost:3030/authentication</code></td>
+    </tr>
+  </tbody>
+</table>      
+### Notes
+1. secretKey=smsbox         
+
+## Restful Mapping of Feathers Service Methods                    
+### Retrieves a list of all resources from the service
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code>/users</code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code>GET</code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong> <code>{ "total" : [number], "limit" : [number], "skip": [number], "data" : [ { "id" : [number], "email" : [alphanumeric], "permissions": [string] } ] }</code></td>
     </tr>
     <tr>
       <td><strong>Error Response</strong></td>
@@ -28,9 +65,7 @@
     </tr>
     <tr>
       <td><strong>Sample Call</strong></td>
-      <td><code>curl -H "Content-Type: application/json" -X POST -d '{"email":"admin@smsc.io","password":"admin"}' http://localhost:3030/authentication</code></td>
+      <td><code>curl http://localhost:3030/users</code></td>
     </tr>
   </tbody>
-</table>      
-### Notes
-1. secretKey=smsbox                             
+</table> 
