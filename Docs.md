@@ -36,7 +36,8 @@
 1. secretKey=smsbox         
 
 ## Restful Mapping of Feathers Service Methods                    
-### Retrieves a list of all resources from the service
+### Find
+#### Retrieves a list of all resources from the service
 <table>
   <tbody>
     <tr>
