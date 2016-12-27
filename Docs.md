@@ -104,3 +104,40 @@
     </tr>
   </tbody>
 </table> 
+### Create
+#### Creates a new resource with data
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code>/users</code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code>POST</code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td><strong>Optional: </strong> <code>"id" : [number], "email" : [alphanumeric], "permissions": [string]</code></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td><strong>Code:</strong>  201 Created <br /> <strong>Content:</strong> <code>{ "id" : [number], "email" : [alphanumeric], "permissions": [string] }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong> <code>{"name":"NotAuthenticated","message":"No auth token","code":401,"className":"not-authenticated","errors":{}}</code> <br/> OR <br/> <strong>Code:</strong>  500 Internal Server Error <br /> <strong>Content:</strong> <code>{
+  "name": "GeneralError",
+  "message": "ER_BAD_FIELD_ERROR: Unknown column columnName = [string], "code": 500, "className": "general-error", "data": {}, "errors": {} }</code> </td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td><code>curl -H "Content-Type: application/json" -X POST -d '{ "email": "smsbox@sms.io", "password": "smsbox" }' http://localhost:3030/users
+</code></td>
+    </tr>
+  </tbody>
+</table> 
