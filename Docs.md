@@ -174,3 +174,37 @@
     </tr>
   </tbody>
 </table> 
+### Patch
+#### Merges the existing data of the resource identified by id with the new data
+<table>
+  <tbody>
+    <tr>
+      <td><strong>URL</strong></td>
+      <td><code>/users/:id</code></td>
+    </tr>
+    <tr>
+      <td><strong>Method</strong></td>
+      <td><code>PATCH</code></td>
+    </tr>
+    <tr>
+      <td><strong>URL Params</strong></td>
+      <td><strong>Required: </strong><code>id[number]</code></td>
+    </tr>
+    <tr>
+      <td><strong>Data Params</strong></td>
+      <td><strong>Optional: </strong> <code>"id" : [number], "email" : [alphanumeric], "permissions": [string]</code></td>
+    </tr>
+    <tr>
+      <td><strong>Success Response</strong></td>
+      <td><strong>Code:</strong>  200 OK <br /> <strong>Content:</strong> <code>{ "id" : [number], "email" : [alphanumeric], "permissions": [string] }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Error Response</strong></td>
+      <td><strong>Code:</strong>  401 UNAUTHORIZED <br /> <strong>Content:</strong> <code>{"name":"NotAuthenticated","message":"No auth token","code":401,"className":"not-authenticated","errors":{}}</code> <br/> OR <br/> <strong>Code:</strong>  404 Not Found <br /> <strong>Content:</strong> <code>{ "name": "NotFound", "message": "No record found for id = [number]", "code": 404, "className": "not-found", "errors": {} }</code></td>
+    </tr>
+    <tr>
+      <td><strong>Sample Call</strong></td>
+      <td><code>curl -H "Content-Type: application/json" -X PUT -d '{ "email": "smsbox@sms.io" }' http://localhost:3030/users/1</code></td>
+    </tr>
+  </tbody>
+</table> 
